@@ -1,0 +1,309 @@
+	
+{
+  "document_title": "Industrial Robots Manufacturing and Working Documentation",
+  "document_type": "Technical Documentation",
+  "source": "Industrial Robotics Knowledge Base",
+  "language": "English",
+  "created_at": "2026-05-26",
+  "sections": [
+    {
+      "section_id": "SEC-001",
+      "section_title": "Introduction to Robotics",
+      "section_summary": "This section explains the fundamentals of robotics, industrial robots, and their role in automation and manufacturing industries.",
+      "keywords": [
+        "robotics",
+        "industrial robots",
+        "automation",
+        "manufacturing",
+        "robot systems"
+      ],
+      "content": [
+        {
+          "content_id": "CNT-001",
+          "content_type": "paragraph",
+          "heading": "Overview of Robotics",
+          "paragraph": "Robotics is a branch of engineering and technology focused on designing, building, programming, and operating robots. Industrial robots are programmable machines capable of performing repetitive, dangerous, and high-precision tasks with speed and accuracy. Robotics combines multiple engineering domains including mechanical engineering, electronics, computer science, artificial intelligence, and automation systems. Modern industrial robots are widely used in manufacturing industries, healthcare systems, logistics operations, agriculture, and smart factories to improve productivity, efficiency, and workplace safety.",
+          "semantic_tags": [
+            "robotics",
+            "industrial automation",
+            "robot engineering",
+            "smart manufacturing"
+          ],
+          "important_entities": [
+            "Industrial Robots",
+            "Automation Systems",
+            "Artificial Intelligence"
+          ],
+          "references": [],
+          "metadata": {
+            "page_number": "1",
+            "topic": "Robotics",
+            "subtopic": "Introduction"
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "SEC-002",
+      "section_title": "History of Industrial Robots",
+      "section_summary": "This section describes the evolution of industrial robots from early automation systems to AI-powered smart manufacturing systems.",
+      "keywords": [
+        "history",
+        "industrial robots",
+        "automation evolution",
+        "Unimate",
+        "AI robotics"
+      ],
+      "content": [
+        {
+          "content_id": "CNT-002",
+          "content_type": "paragraph",
+          "heading": "Evolution of Industrial Robotics",
+          "paragraph": "The development of industrial robots began during the mid-20th century with the introduction of programmable automation systems. The first industrial robot, known as Unimate, was introduced in 1961 and used in automobile manufacturing industries. Over time, robotics technology evolved from simple mechanical automation into intelligent AI-powered systems capable of autonomous operations. Major developments included computer-controlled robots, sensor-integrated systems, collaborative robots, predictive maintenance technologies, and smart factory automation. Modern robotics systems are integrated with artificial intelligence, IoT platforms, and cloud computing technologies.",
+          "semantic_tags": [
+            "robot history",
+            "automation evolution",
+            "AI robotics",
+            "smart factories"
+          ],
+          "important_entities": [
+            "Unimate",
+            "Artificial Intelligence",
+            "IoT"
+          ],
+          "references": [],
+          "metadata": {
+            "page_number": "2",
+            "topic": "Robotics History",
+            "subtopic": "Industrial Evolution"
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "SEC-003",
+      "section_title": "Main Components of a Robot",
+      "section_summary": "This section explains the major hardware and control components used in industrial robot systems.",
+      "keywords": [
+        "robot components",
+        "controller",
+        "sensors",
+        "motors",
+        "actuators",
+        "end effectors"
+      ],
+      "content": [
+        {
+          "content_id": "CNT-003",
+          "content_type": "paragraph",
+          "heading": "Core Robot Components",
+          "paragraph": "Industrial robots consist of several interconnected components that work together to perform automated operations. The controller acts as the brain of the robot by processing instructions and managing operations. Sensors collect environmental and machine data such as temperature, pressure, vibration, motion, and object position. Motors and actuators generate physical movement by converting electrical energy into mechanical motion. End effectors are tools attached to robotic arms, including grippers, welding tools, and paint sprayers. The power supply provides the electrical energy required for robot operation and industrial automation tasks.",
+          "semantic_tags": [
+            "robot hardware",
+            "controllers",
+            "robot sensors",
+            "automation components"
+          ],
+          "important_entities": [
+            "Controller",
+            "Sensors",
+            "Actuators",
+            "End Effectors"
+          ],
+          "references": [],
+          "metadata": {
+            "page_number": "3",
+            "topic": "Robot Components",
+            "subtopic": "Hardware Systems"
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "SEC-004",
+      "section_title": "How Industrial Robots Work",
+      "section_summary": "This section explains the working process and operational workflow of industrial robots.",
+      "keywords": [
+        "robot working",
+        "automation workflow",
+        "robot operation",
+        "feedback systems",
+        "robot movement"
+      ],
+      "content": [
+        {
+          "content_id": "CNT-004",
+          "content_type": "paragraph",
+          "heading": "Industrial Robot Working Process",
+          "paragraph": "Industrial robots operate using programmed instructions and sensor-based feedback systems. The robot first receives instructions from computer programs, PLC systems, or AI-based controllers. Sensors collect real-time information from the surrounding environment and send the data to the controller for processing. The controller calculates movement and operational decisions, while motors and actuators move robotic joints and arms accordingly. Feedback systems continuously monitor the operation to ensure accuracy and detect errors. Industrial robots are commonly used for welding, packaging, painting, assembly, material handling, and manufacturing automation processes.",
+          "semantic_tags": [
+            "robot operations",
+            "feedback systems",
+            "PLC systems",
+            "automation workflow"
+          ],
+          "important_entities": [
+            "PLC Systems",
+            "Controllers",
+            "Sensors",
+            "Motors"
+          ],
+          "references": [],
+          "metadata": {
+            "page_number": "4",
+            "topic": "Robot Operations",
+            "subtopic": "Working Mechanism"
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "SEC-005",
+      "section_title": "Robot Manufacturing Process",
+      "section_summary": "This section explains how industrial robots are designed, assembled, programmed, tested, and deployed.",
+      "keywords": [
+        "robot manufacturing",
+        "CAD",
+        "robot assembly",
+        "testing",
+        "calibration"
+      ],
+      "content": [
+        {
+          "content_id": "CNT-005",
+          "content_type": "procedure",
+          "heading": "Stages of Robot Manufacturing",
+          "paragraph": "The manufacturing process of industrial robots involves several engineering stages. Engineers first design robot structures using CAD software and select durable materials such as steel, aluminum, and composite materials. Mechanical assembly includes installing robot joints, gears, motors, and frames. Electronic integration involves adding controllers, sensors, wiring systems, and circuit boards. Software programming is performed to define movement logic, automation tasks, and operational workflows. Robots are then tested and calibrated for speed, safety, precision, and reliability before being deployed into industrial production environments and smart factory systems.",
+          "semantic_tags": [
+            "robot manufacturing",
+            "CAD modeling",
+            "robot assembly",
+            "industrial deployment"
+          ],
+          "important_entities": [
+            "CAD Software",
+            "Robot Controllers",
+            "Industrial Production Systems"
+          ],
+          "references": [],
+          "metadata": {
+            "page_number": "5",
+            "topic": "Manufacturing",
+            "subtopic": "Robot Production"
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "SEC-006",
+      "section_title": "Sensors Used in Robots",
+      "section_summary": "This section describes various sensors used in industrial robots and their applications in automation and monitoring.",
+      "keywords": [
+        "robot sensors",
+        "temperature sensors",
+        "vision systems",
+        "motion sensors",
+        "predictive maintenance"
+      ],
+      "content": [
+        {
+          "content_id": "CNT-006",
+          "content_type": "paragraph",
+          "heading": "Industrial Robot Sensor Systems",
+          "paragraph": "Sensors are essential components that allow industrial robots to monitor and understand their environment. Temperature sensors monitor heat levels in machines and motors, while pressure sensors measure hydraulic and pneumatic pressure. Ultrasonic sensors detect object distance and obstacles, whereas vision sensors use cameras for object recognition and inspection systems. Motion sensors track movement and positioning, and vibration sensors help detect abnormal machine behavior for predictive maintenance applications. These sensors improve industrial safety, automation accuracy, operational efficiency, and real-time monitoring in smart manufacturing systems.",
+          "semantic_tags": [
+            "sensor systems",
+            "machine monitoring",
+            "vision systems",
+            "predictive maintenance"
+          ],
+          "important_entities": [
+            "Temperature Sensors",
+            "Vision Sensors",
+            "Vibration Sensors"
+          ],
+          "references": [],
+          "metadata": {
+            "page_number": "6",
+            "topic": "Sensors",
+            "subtopic": "Industrial Monitoring"
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "SEC-007",
+      "section_title": "Robot Programming",
+      "section_summary": "This section explains robot programming technologies and automation control systems.",
+      "keywords": [
+        "robot programming",
+        "Python",
+        "PLC",
+        "ROS",
+        "automation software"
+      ],
+      "content": [
+        {
+          "content_id": "CNT-007",
+          "content_type": "paragraph",
+          "heading": "Programming Industrial Robots",
+          "paragraph": "Industrial robots are programmed using software systems and automation programming languages such as Python, C++, Java, PLC programming, and ROS (Robot Operating System). Robot programming controls robotic movement, object detection, sensor communication, automation workflows, and industrial operations. Advanced programming systems also integrate artificial intelligence, machine learning, and real-time industrial monitoring. Software instructions allow robots to perform repetitive industrial tasks with high speed, consistency, and precision.",
+          "semantic_tags": [
+            "robot software",
+            "automation programming",
+            "ROS",
+            "industrial control"
+          ],
+          "important_entities": [
+            "Python",
+            "ROS",
+            "PLC Programming"
+          ],
+          "references": [],
+          "metadata": {
+            "page_number": "7",
+            "topic": "Programming",
+            "subtopic": "Automation Software"
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "SEC-008",
+      "section_title": "Artificial Intelligence in Robotics",
+      "section_summary": "This section explains the role of artificial intelligence and machine learning in industrial robotics.",
+      "keywords": [
+        "AI robotics",
+        "machine learning",
+        "computer vision",
+        "predictive maintenance",
+        "deep learning"
+      ],
+      "content": [
+        {
+          "content_id": "CNT-008",
+          "content_type": "paragraph",
+          "heading": "AI-Powered Robotics",
+          "paragraph": "Artificial Intelligence enables industrial robots to perform intelligent decision-making and autonomous operations. AI technologies include machine learning, deep learning, computer vision, and natural language processing. AI-powered robots can perform object recognition, autonomous navigation, predictive maintenance, and self-learning operations. Machine learning algorithms analyze sensor data to predict failures and optimize industrial processes. AI improves flexibility, automation efficiency, operational accuracy, and smart manufacturing capabilities in modern industrial systems.",
+          "semantic_tags": [
+            "AI systems",
+            "machine learning",
+            "computer vision",
+            "autonomous robots"
+          ],
+          "important_entities": [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Computer Vision"
+          ],
+          "references": [],
+          "metadata": {
+            "page_number": "8",
+            "topic": "Artificial Intelligence",
+            "subtopic": "AI Robotics"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+dashboard
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="sidebar">
+<h2>Machine AI</h2>
+<ul>
+<li><a href="/">Dashboard</a></li>
+<li><a href="/predict">Predict</a></li>
+<li><a href="/analytics">Analytics</a></li>
+<li><a href="/reports">Reports</a></li>
+<li><a href="/settings">Settings</a></li>
+</ul>
+</div>
+
+<div class="main">
+<h1>:bar_chart: Dashboard</h1>
+
+<div class="cards">
+
+<div class="card">
+Total Machines
+<h2>{{ total }}</h2>
+</div>
+
+<div class="card">
+Healthy Machines
+<h2>{{ healthy }}</h2>
+</div>
+
+<div class="card">
+Failure Risk
+<h2>{{ risk }}</h2>
+</div>
+
+
+</div>
+
+</div>
+
+</body>
+</html>

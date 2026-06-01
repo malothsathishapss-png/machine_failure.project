@@ -1,0 +1,131 @@
+reports
+<!DOCTYPE html>
+<html>
+<head>
+<title>Premium Reports</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="sidebar">
+<h2>Machine AI</h2>
+<ul>
+<li><a href="/">Dashboard</a></li>
+<li><a href="/predict">Predict</a></li>
+<li><a href="/analytics">Analytics</a></li>
+<li><a href="/reports">Reports</a></li>
+<li><a href="/settings">Settings</a></li>
+</ul>
+</div>
+
+<div class="main">
+
+<h1>:rocket: Futuristic Reports Center</h1>
+
+<!-- KPI Cards -->
+<div class="report-grid">
+
+<div class="report-box blue">
+<h3>Total Predictions</h3>
+<p>{{ total }}</p>
+</div>
+
+<div class="report-box green">
+<h3>Healthy Machines</h3>
+<p>{{ healthy }}</p>
+</div>
+
+<div class="report-box red">
+<h3>Risk Machines</h3>
+<p>{{ risk }}</p>
+</div>
+
+<div class="report-box purple">
+<h3>Accuracy</h3>
+<p>{{ accuracy }}%</p>
+</div>
+
+</div>
+
+<!-- Charts -->
+<div class="chart-grid">
+
+<div class="chart-card">
+<h2>Status Chart</h2>
+<canvas id="pieChart"></canvas>
+</div>
+
+<div class="chart-card">
+<h2>Trend Chart</h2>
+<canvas id="lineChart"></canvas>
+</div>
+
+</div>
+
+<!-- Latest Prediction -->
+<div class="latest-card">
+<h2>:pushpin: Latest Prediction</h2>
+
+<p><b>Machine Type:</b> {{ latest_machine }}</p>
+<p><b>Status:</b> {{ latest_status }}</p>
+<p><b>Healthy %:</b> {{ latest_healthy }}</p>
+<p><b>Failure %:</b> {{ latest_failure }}</p>
+
+</div>
+
+<!-- Buttons -->
+<div class="button-area">
+<button onclick="window.print()">:printer: Print</button>
+<button onclick="downloadCSV()">:inbox_tray: Export CSV</button>
+<button onclick="downloadPDF()">:page_facing_up: Download PDF</button>
+</div>
+
+</div>
+
+<script>
+
+/* Pie Chart */
+new Chart(document.getElementById("pieChart"),{
+type:"doughnut",
+data:{
+labels:["Healthy","Risk"],
+datasets:[{
+data:[{{ healthy }},{{ risk }}]
+}]
+}
+});
+
+/* Line Chart */
+new Chart(document.getElementById("lineChart"),{
+type:"line",
+data:{
+labels:["1","2","3","4","5"],
+datasets:[{
+label:"Predictions",
+data:[5,8,6,10,{{ total }}],
+fill:false
+}]
+}
+});
+
+/* CSV */
+function downloadCSV(){
+let csv="Total,Healthy,Risk,Accuracy\n{{ total }},{{ healthy }},{{ risk }},{{ accuracy }}";
+let blob=new Blob([csv],{type:"text/csv"});
+let a=document.createElement("a");
+a.href=URL.createObjectURL(blob);
+a.download="report.csv";
+a.click();
+}
+
+/* PDF */
+function downloadPDF(){
+window.print();
+}
+
+</script>
+
+</body>
+</html>

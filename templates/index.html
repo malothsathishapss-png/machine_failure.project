@@ -1,0 +1,145 @@
+index.html
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Machine Failure Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h2>Machine AI</h2>
+
+    <ul>
+        <li><a href="/">Dashboard</a></li>
+        <li><a href="/predict">Predict</a></li>
+        <li><a href="/analytics">Analytics</a></li>
+        <li><a href="/reports">Reports</a></li>
+        <li><a href="/settings">Settings</a></li>
+    </ul>
+</div>
+
+<!-- Main -->
+<div class="main">
+
+    <div class="topbar">
+        <h1>:wrench: Machine Failure Prediction Dashboard</h1>
+    </div>
+
+    <!-- LEFT + RIGHT SAME ROW -->
+    <div class="container">
+
+        <!-- LEFT SIDE FORM -->
+        <form action="/predict_result" method="POST" class="form-box">
+
+            <div class="grid">
+
+                <div>
+                    <label>Machine Type</label>
+                    <select name="Machine_Type">
+                        <option value="L">L - Low</option>
+                        <option value="M">M - Medium</option>
+                        <option value="H">H - High</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Air Temperature [K]</label>
+                    <input type="number" step="any" name="air_temp" required>
+                </div>
+
+                <div>
+                    <label>Process Temperature [K]</label>
+                    <input type="number" step="any" name="process_temp" required>
+                </div>
+
+                <div>
+                    <label>Rotational Speed [rpm]</label>
+                    <input type="number" step="any" name="rpm" required>
+                </div>
+
+                <div>
+                    <label>Torque [Nm]</label>
+                    <input type="number" step="any" name="torque" required>
+                </div>
+
+                <div>
+                    <label>Tool Wear [min]</label>
+                    <input type="number" step="any" name="tool_wear" required>
+                </div>
+
+                <div>
+                    <label>Tool Wear Failure</label>
+                    <select name="TWF">
+                        <option value="0">No</option>
+                        <option value="1">Yes</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Heat Dissipation Failure</label>
+                    <select name="HDF">
+                        <option value="0">No</option>
+                        <option value="1">Yes</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Power Failure</label>
+                    <select name="PWF">
+                        <option value="0">No</option>
+                        <option value="1">Yes</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Overstrain Failure</label>
+                    <select name="OSF">
+                        <option value="0">No</option>
+                        <option value="1">Yes</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Random Failure</label>
+                    <select name="RNF">
+                        <option value="0">No</option>
+                        <option value="1">Yes</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <button type="submit">Predict Machine Status</button>
+
+        </form>
+
+        <!-- RIGHT SIDE OUTPUT -->
+        <div class="result">
+
+            {% if prediction %}
+
+                <h2>Prediction Output</h2>
+
+                <div class="status-box">
+                    {{ prediction|safe }}
+                </div>
+
+            {% else %}
+
+                <h2>Prediction Output</h2>
+                <p>Enter machine values and click Predict.</p>
+
+            {% endif %}
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
